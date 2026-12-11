@@ -1,0 +1,11 @@
+# 登录态：绝对不能提交
+.profile/
+config.json
+*.cookie
+Cookies
+
+# 运行产物
+shots/
+*.log
+__pycache__/
+*.pyc
